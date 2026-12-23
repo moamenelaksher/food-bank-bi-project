@@ -83,12 +83,12 @@ Three PivotTables on the cleaned distribution extract (boxes by governorate, mon
 - **Overview:** three KPI cards and five visuals (boxes by governorate, boxes by month, donations by channel, donations by donor type, top 8 volunteers by boxes).
 
 - ### Overview
-![Overview dashboard](images/Dashboard_OverView.png)
+![Overview dashboard](Dashboard%20OverView.png)
 
 - **The Ask:** cost per box, active volunteers, a governorate table and a written answer to the brief.
 
 ### The Ask
-![The Ask page](images/Dashboard_The_Ask.png)
+![The Ask page](Dashboard%20The%20Ask.png)
 
 ## Key findings
 
@@ -110,12 +110,12 @@ The report reads directly from SQL Server, so a refresh takes one click. In a li
 
 ## Files
 
-- The three source CSVs (raw and messy on purpose)
+- `finance_donations_2026.csv`, `hr_volunteers_2026.csv`, `operations_distributions_2026.csv`: raw source files
 - `erp_departments.csv`: master data lookup
-- `FoodBank-BI.pbix`: Power BI report
-- `FoodBank-KPIs.xlsx`: Excel PivotTable cross-check
-- `dashboard-overview.png`, `dashboard-the-ask.png`: report pages
-- `quality_log.md`: data quality log
+- `FOODBANK_SQLQuery.sql`: T-SQL loading and cleaning script
+- `Food Bank BI.pbix`: Power BI report
+- `FoodBankKPIs.xlsx`: Excel PivotTable cross-check
+- `Dashboard OverView.png`, `Dashboard The Ask.png`: report pages
 
 ## Notes
 
