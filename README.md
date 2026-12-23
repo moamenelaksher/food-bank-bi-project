@@ -81,7 +81,14 @@ Three PivotTables on the cleaned distribution extract (boxes by governorate, mon
 ## The report
 
 - **Overview:** three KPI cards and five visuals (boxes by governorate, boxes by month, donations by channel, donations by donor type, top 8 volunteers by boxes).
+
+- ### Overview
+![Overview dashboard](images/Dashboard_OverView.png)
+
 - **The Ask:** cost per box, active volunteers, a governorate table and a written answer to the brief.
+
+### The Ask
+![The Ask page](images/Dashboard_The_Ask.png)
 
 ## Key findings
 
