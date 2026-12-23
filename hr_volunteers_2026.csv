@@ -1,0 +1,45 @@
+employee_id,full_name,dept_code,job_title,hire_date,employment_type,status,manager_id,weekly_hours
+VOL-001,Nour  Kamel,DWR,Data Entry,2024-03-24,Volunteer,Active,MGR-04,10
+VOL-002,Hassan Nabil,OPS,Field Coordinator,27-Mar-2023,Part-time,Active,MGR-02,
+VOL-003,Heba  Hassan,FIN,Finance Assistant,28-Nov-2024,Volunteer,Active,MGR-04,12
+VOL-004,Aya Ali,WHS,Packer,23/09/2024,Volunteer,Inactive,MGR-02,
+VOL-005,Fady Mahmoud,HRD,HR Assistant,21-Feb-2024,Volunteer,Active,,20
+VOL-006,MAHMOUD FATHY,OPS,Field Coordinator,16/02/2023,Part-time,Active,MGR-01,30
+VOL-007,KHALED FOUAD,DWR,Data Entry,2025-12-13,Volunteer,Active,MGR-03,25
+VOL-008,Sayed Hegazy,WHSE,Packer,13/07/2024,Part-time,Active,MGR-03,30
+VOL-009,Alaa  Adel,LOG,Driver,18-Oct-2023,Volunteer,Active,MGR-01,
+VOL-010,Mostafa Zaki,HRD,HR Assistant,2024-03-24,Part-time,Active,MGR-02,10
+VOL-011,Khaled Kamel,LOG,Driver,2023-12-16,Part-time,Active,MGR-03,20
+VOL-012,Salma Fouad,LOG,Driver,28-Jan-2024,Volunteer,Active,MGR-03,35
+VOL-013,Ghada Salem,DWR,Data Entry,28/12/2023,Full-time,Active,MGR-02,15
+VOL-014,Hassan Ibrahim,WHS,Packer,07/06/2023,Full-time,Active,,10
+VOL-015,Omar Hegazy,FIN,Finance Assistant,14-Jul-2024,Volunteer,active,MGR-02,
+VOL-016,  Adel Fouad ,FIN,Finance Assistant,27-Jun-2026,Volunteer,Active,,20
+VOL-017,Heba Ibrahim,LOG,Driver,25/01/2023,Full-time,Active,MGR-03,10
+VOL-018,  Hoda Kamel ,FIN,Finance Assistant,13/12/2025,Full-time,Active,MGR-02,40
+VOL-019,Reem Kamel,HRD,HR Assistant,25-Dec-2024,Volunteer,Active,MGR-03,12
+VOL-020,  Ghada Hassan ,DWR,Data Entry,01-May-2024,Part-time,active,MGR-04,24
+VOL-021,Wael Abdelrahman,OPS,Field Coordinator,2026-10-16,Part-time,Active,MGR-04,35
+VOL-022,Doaa El-Sayed,LOG,Driver,24-Nov-2023,Volunteer,Inactive,MGR-03,30
+VOL-023,Hassan Ali,DWR,Data Entry,06/02/2025,Volunteer,Active,MGR-03,25
+VOL-024,Heba  Ali,VLM,Volunteer Coordinator,12-Jun-2024,Full-time,Active,MGR-03,20
+VOL-025,  Ghada Nabil ,VLM,Volunteer Coordinator,2023-10-26,Part-time,Active,MGR-02,30
+VOL-026,Aya Adel,HRD,HR Assistant,2024-08-13,Volunteer,Active,MGR-03,
+VOL-027,Shaimaa  Sobhy,LOG,Driver,27-Aug-2026,Full-time,Active,MGR-02,20
+VOL-028,Noha  Ibrahim,WHSE,Finance Assistant,11-Jan-2026,Part-time,Inactive,MGR-03,40
+VOL-029,Sara Hassan,FIN,Finance Assistant,27-May-2025,Volunteer,ACTIVE,,35
+VOL-030,Fady Fathy,WHSE,Driver,23-Nov-2023,Volunteer,Active,MGR-04,15
+VOL-031,  Sherif Nabil ,DWR,Data Entry,03-Jun-2025,Full-time,Active,MGR-03,25
+VOL-032,Rana Gamal,HRD,HR Assistant,2025-08-13,Full-time,Active,MGR-02,24
+VOL-033,Aya Tarek,OPS,Field Coordinator,26/04/2025,Volunteer,ACTIVE,MGR-04,10
+VOL-034,  Noha El-Sayed ,DWR,Data Entry,16/04/2024,Full-time,Active,MGR-03,
+VOL-035,Fady Rashad,FIN,Finance Assistant,2025-01-28,Volunteer,Active,MGR-01,24
+VOL-036,  Tarek Abdelrahman ,DWR,Data Entry,17-Jun-2023,Part-time,Active,MGR-01,40
+VOL-037,Adel Kamel,FIN,Finance Assistant,22/10/2025,Volunteer,Active,MGR-03,10
+VOL-038,YASMINE ZAKI,FIN,Finance Assistant,18-Feb-2024,Full-time,Inactive,MGR-04,35
+VOL-039,Hassan El-Sayed,LOG,Driver,28/06/2024,Full-time,Active,MGR-02,24
+VOL-040,Hassan Rashad,DWR,Data Entry,2024-03-28,Full-time,Inactive,MGR-01,10
+VOL-023,Hassan Ali,DWR,Data Entry,06/02/2025,Volunteer,Active,MGR-03,25
+VOL-033,Aya Tarek,OPS,Field Coordinator,26/04/2025,Volunteer,ACTIVE,MGR-04,10
+VOL-010,Mostafa Zaki,HRD,HR Assistant,2024-03-24,Part-time,Active,MGR-02,10
+VOL-002,Hassan Nabil,OPS,Field Coordinator,27-Mar-2023,Part-time,Active,MGR-02,

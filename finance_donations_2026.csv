@@ -1,0 +1,536 @@
+donation_id,donation_date,month,donor_type,donor_name,channel,amount_egp,recorded_by
+DON-2026-0372,02/01/2026,2026-01,company,Cairo Cement Group,in-kind,17000,VOL-015
+DON-2026-0267,03-Jan-2026,يناير,individual,,online,300,VOL-036
+DON-2026-0325,03-Jan-2026,Jan,individual,Individual donor,online,  750  ,VOL-021
+DON-2026-0325,03-Jan-2026,Jan,individual,Individual donor,online,  750  ,VOL-021
+DON-2026-0005,04/01/2026,Jan,individual ,  Ahmed Ali ,online,600,VOL-017
+DON-2026-0075,04/01/2026,2026-01,individual,  Ahmed Ali ,cash,1800,VOL-005
+DON-2026-0075,04/01/2026,2026-01,individual,  Ahmed Ali ,cash,1800,VOL-005
+DON-2026-0174,05/01/2026,Jan,individual,,cash,1800,VOL-016
+DON-2026-0285,2026-01-05,Jan,Company,El Masry Textiles,bank transfer ,egp 50000,VOL-901
+DON-2026-0210,06/01/2026,Jan,Individual,,cash,750,VOL-025
+DON-2026-0137,08/01/2026,2026-01,company,East Delta Mills,bank transfer ,30000,VOL-010
+DON-2026-0472,09-Jan-2026,2026-01,individual ,Anonymous,in-kind,egp 2600,VOL-028
+DON-2026-0078,2026-01-10,2026-01, individual,  Ahmed Ali ,bank transfer,300,VOL-005
+DON-2026-0181,2026-01-11,Jan,school,Ismailia Language School,bank transfer,17500,VOL-015
+DON-2026-0208,11-Jan-2026,Jan,company,شركة الدلتا للأغذية,bank transfer,70000,VOL-014
+DON-2026-0248,15-Jan-2026,يناير,school,St. Mark School,online,13000,VOL-013
+DON-2026-0492,15/01/2026,2026-01,Company,شركة مصر للبلاستيك,in-kind,13000,VOL-012
+DON-2026-0314,16-Jan-2026,2026-01,individual,,online,1200,VOL-021
+DON-2026-0402,16-Jan-2026,2026-01,Individual,Anonymous,cash,600,VOL-037
+DON-2026-0478,19/01/2026,Jan,Company,Cairo Cement Group,bank transfer,90000,VOL-035
+DON-2026-0302,20/01/2026,يناير,individual,,Bank Transfer,750,VOL-001
+DON-2026-0474,20-Jan-2026,Jan,individual,Individual donor,in-kind,2700 EGP,VOL-003
+DON-2026-0272,23-Jan-2026,January,Individual,,cash,400,VOL-037
+DON-2026-0366,2026-01-25,2026-01,individual,,cash,2500,VOL-031
+DON-2026-0135,2026-01-27,2026-01,Individual,,cash,2500,VOL-036
+DON-2026-0500,2026-01-28,يناير,mosque ,مسجد الرحمة,cash,9000,VOL-023
+DON-2026-0164,01-Feb-2026,February,individual,فاعل خير,cash,600,VOL-011
+DON-2026-0232,2026-02-01,فبراير,company,Green Fields Farms,online,25000,VOL-023
+DON-2026-0345,01-Feb-2026,2026-02,school,Al Azhar Institute,bank transfer,egp 25000,VOL-022
+DON-2026-0357,2026-02-01,2026-02,individual,Anonymous,online,1200,VOL-031
+DON-2026-0473,2026-02-01,Feb,company,Cairo Cement Group,Bank Transfer,75000,VOL-007
+DON-2026-0129,02/02/2026,Feb,individual,  Ahmed Ali ,in-kind,  2200  ,VOL-024
+DON-2026-0307,02/02/2026,2026-02,individual ,,cash,300,VOL-005
+DON-2026-0396,03/02/2026,Feb, individual,فاعل خير,online,600,VOL-031
+DON-2026-0154,04/02/2026,2026-02,individual,Anonymous,cash,1200,VOL-016
+DON-2026-0355,2026-02-04,2026-02, individual,فاعل خير,online,1200,VOL-024
+DON-2026-0477,04-Feb-2026,2026-02,Company,Green Fields Farms,bank transfer ,60000,VOL-039
+DON-2026-0220,05-Feb-2026,Feb,company,East Delta Mills,bank transfer ,40000,VOL-025
+DON-2026-0394,05-Feb-2026,2026-02,Mosque,, cash,11000,VOL-011
+DON-2026-0493,05-Feb-2026,2026-02,individual,فاعل خير,cash,1200 EGP,VOL-033
+DON-2026-0204,06-Feb-2026,February,mosque,مسجد السلام,in-kind,7500,VOL-026
+DON-2026-0049,2026-02-07,2026-02,School,مدرسة النصر الابتدائية,in-kind,6000,VOL-009
+DON-2026-0313,07-Feb-2026,فبراير,school,مدرسة المستقبل,in-kind,13500,VOL-004
+DON-2026-0392,2026-02-07,2026-02,individual,فاعل خير,cash ,  2500  ,VOL-007
+DON-2026-0488,2026-02-07,2026-02,company,شركة مصر للبلاستيك,bank transfer,EGP 25000,VOL-030
+DON-2026-0229,08/02/2026,2026-02,Individual,  Ahmed Ali ,in-kind,2200,VOL-021
+DON-2026-0425,08/02/2026,2026-02,school,Cairo International School,online,10500,VOL-017
+DON-2026-0217,09/02/2026,2026-02,individual ,,cash,400,VOL-036
+DON-2026-0235,2026-02-09,February,School,مدرسة النصر الابتدائية,in-kind,8000,VOL-013
+DON-2026-0235,2026-02-09,February,School,مدرسة النصر الابتدائية,in-kind,8000,VOL-013
+DON-2026-0305,2026-02-09,Feb,school ,مدرسة المستقبل,bank transfer,20000,VOL-029
+DON-2026-0107,10-Feb-2026,2026-02,school,Modern Academy, online,21000,VOL-026
+DON-2026-0113,10/02/2026,2026-02,Mosque,مسجد النور,in-kind,  3000  ,VOL-008
+DON-2026-0113,10/02/2026,2026-02,Mosque,مسجد النور,in-kind,  3000  ,VOL-008
+DON-2026-0461,10-Feb-2026,2026-02,Individual,Individual donor,cash,300,VOL-022
+DON-2026-0085,11-Feb-2026,2026-02,school,مدرسة المستقبل,online,  14500  ,VOL-035
+DON-2026-0039,12-Feb-2026,2026-02,Company,Delta Foods,in-kind,29000,VOL-020
+DON-2026-0329,12-Feb-2026,2026-02,mosque,مسجد النور,cash,5000,VOL-022
+DON-2026-0082,2026-02-13,Feb,school,Ismailia Language School,in-kind,5000,VOL-029
+DON-2026-0202,2026-02-13,فبراير,Individual,فاعل خير,cash,1800,VOL-004
+DON-2026-0250,2026-02-13,Feb,Mosque,El Salam Mosque,cash,14000,VOL-023
+DON-2026-0250,2026-02-13,Feb,Mosque,El Salam Mosque,cash,14000,VOL-023
+DON-2026-0153,2026-02-14,Feb,company,El Masry Textiles,bank transfer,EGP 55000,VOL-027
+DON-2026-0191,14-Feb-2026,فبراير,school,Cairo International School,Bank Transfer,EGP 9000,VOL-032
+DON-2026-0196,14/02/2026,Feb,individual,,Online,1000,VOL-038
+DON-2026-0388,2026-02-14,Feb,individual ,,cash,1000,VOL-036
+DON-2026-0388,2026-02-14,Feb,individual ,,cash,1000,VOL-036
+DON-2026-0398,14-Feb-2026,2026-02,mosque,مسجد النور,cash,15500,VOL-039
+DON-2026-0403,14/02/2026,2026-02,individual,  Ahmed Ali ,cash,800,VOL-039
+DON-2026-0403,14/02/2026,2026-02,individual,  Ahmed Ali ,cash,800,VOL-039
+DON-2026-0087,15-Feb-2026,Feb,school ,Modern Academy,Bank Transfer,16500,VOL-029
+DON-2026-0271,15/02/2026,2026-02,individual,,cash ,EGP 1000,VOL-019
+DON-2026-0103,2026-02-16,Feb,company ,Cairo Cement Group,bank transfer,80000,VOL-018
+DON-2026-0221,2026-02-16,February,Individual,  Ahmed Ali ,online,750,VOL-007
+DON-2026-0003,17-Feb-2026,2026-02,individual ,فاعل خير,online,300,VOL-009
+DON-2026-0108,17-Feb-2026,2026-02,Individual,,online,400,VOL-030
+DON-2026-0054,18/02/2026,2026-02,individual,فاعل خير,bank transfer,2500,VOL-019
+DON-2026-0054,18/02/2026,2026-02,individual,فاعل خير,bank transfer,2500,VOL-019
+DON-2026-0149,18-Feb-2026,2026-02,school,Ismailia Language School,online,EGP 32500,VOL-029
+DON-2026-0149,18-Feb-2026,2026-02,school,Ismailia Language School,online,EGP 32500,VOL-029
+DON-2026-0318,20/02/2026,February,Individual,,cash,1500,VOL-023
+DON-2026-0390,20-Feb-2026,February, school,El Nasr School,Bank Transfer,20000,VOL-003
+DON-2026-0116,21-Feb-2026,2026-02,individual ,,cash,1200,VOL-021
+DON-2026-0215,2026-02-21,Feb,mosque,Al Rahman Mosque,cash,11500,VOL-023
+DON-2026-0482,2026-02-21,فبراير,company ,Orascom Logistics,in-kind,23000,VOL-028
+DON-2026-0091,22-Feb-2026,2026-02,individual ,,cash,750,VOL-009
+DON-2026-0093,2026-02-22,فبراير,individual,,online,3000,VOL-033
+DON-2026-0052,23-Feb-2026,Feb,school ,Ismailia Language School,in-kind,9000,VOL-035
+DON-2026-0480,2026-02-23,February,Individual,,online ,2500 EGP,VOL-011
+DON-2026-0061,24/02/2026,Feb,individual,,Cash,1800,VOL-037
+DON-2026-0061,24/02/2026,Feb,individual,,Cash,1800,VOL-037
+DON-2026-0452,2026-02-25,2026-02,school,Cairo International School,Bank Transfer,34500,VOL-008
+DON-2026-0463,25/02/2026,فبراير,company,شركة الدلتا للأغذية,Bank Transfer,80000,VOL-002
+DON-2026-0469,25/02/2026,2026-02,individual,Individual donor,online,1200,VOL-009
+DON-2026-0025,26-Feb-2026,2026-02,Individual,  Ahmed Ali , cash,300,VOL-012
+DON-2026-0466,2026-02-26,فبراير,individual,,cash,800 EGP,VOL-030
+DON-2026-0069,2026-02-27,2026-02,school,St. Mark School,online,36500,VOL-008
+DON-2026-0097,2026-02-27,2026-02,individual ,,online,1500,VOL-037
+DON-2026-0206,28-Feb-2026,2026-02,school ,Cairo International School,in-kind,4000,VOL-005
+DON-2026-0209,28-Feb-2026,2026-02,individual,,cash,400,VOL-005
+DON-2026-0008,02-Mar-2026,Mar,individual,Anonymous,cash,800,VOL-034
+DON-2026-0155,03-Mar-2026,2026-03,individual,,online,500,VOL-009
+DON-2026-0293,03/03/2026,2026-03,individual,,online,800,VOL-027
+DON-2026-0476,03-Mar-2026,Mar,individual,,cash,500,VOL-002
+DON-2026-0257,04-Mar-2026,2026-03,mosque,مسجد السلام,Bank Transfer,6000,VOL-014
+DON-2026-0414,2026-03-04,Mar, company,Delta Foods,Bank Transfer,50000,VOL-037
+DON-2026-0094,05/03/2026,2026-03,individual,,Cash,3000,VOL-026
+DON-2026-0138,2026-03-06,March,Individual,Anonymous,cash,800,VOL-011
+DON-2026-0274,06-Mar-2026,March,school,Al Azhar Institute, bank transfer,  5500  ,VOL-018
+DON-2026-0274,06-Mar-2026,March,school,Al Azhar Institute, bank transfer,  5500  ,VOL-018
+DON-2026-0353,06-Mar-2026,مارس,school,Modern Academy,bank transfer,EGP 8000,VOL-015
+DON-2026-0447,06/03/2026,2026-03,individual ,,bank transfer ,1800,VOL-006
+DON-2026-0251,07-Mar-2026,Mar,individual,,cash,  1500  ,VOL-003
+DON-2026-0283,2026-03-07,2026-03,Individual,Individual donor,online,800,VOL-028
+DON-2026-0311,07-Mar-2026,مارس,Individual,,Cash,400,VOL-035
+DON-2026-0407,2026-03-07,Mar,school,Cairo International School,bank transfer,8500,VOL-005
+DON-2026-0286,2026-03-08,March,Individual,فاعل خير, cash,EGP 800,VOL-026
+DON-2026-0286,2026-03-08,March,Individual,فاعل خير, cash,EGP 800,VOL-026
+DON-2026-0083,09/03/2026,Mar,school,مدرسة المستقبل,in-kind,11000,VOL-006
+DON-2026-0159,2026-03-09,2026-03,school,Modern Academy,online,13000,VOL-008
+DON-2026-0404,09-Mar-2026,2026-03,individual,Anonymous,Cash,300,VOL-025
+DON-2026-0084,10/03/2026,Mar,mosque,El Salam Mosque,cash ,2000,VOL-027
+DON-2026-0084,10/03/2026,Mar,mosque,El Salam Mosque,cash ,2000,VOL-027
+DON-2026-0200,10/03/2026,2026-03,Individual,,cash ,egp 500,VOL-039
+DON-2026-0332,10-Mar-2026,2026-03,Mosque,El Salam Mosque,Cash,11000 EGP,VOL-008
+DON-2026-0451,2026-03-10,2026-03,Individual,Individual donor,bank transfer,3000,VOL-024
+DON-2026-0451,2026-03-10,2026-03,Individual,Individual donor,bank transfer,3000,VOL-024
+DON-2026-0495,10-Mar-2026,Mar,mosque,مسجد السلام, in-kind,8500,VOL-017
+DON-2026-0019,11-Mar-2026,Mar,company,Delta Foods,in-kind,26000,VOL-019
+DON-2026-0297,2026-03-11,Mar,individual,فاعل خير,bank transfer,egp 2500,VOL-013
+DON-2026-0323,11-Mar-2026,2026-03,school,El Nasr School,bank transfer ,egp 16500,VOL-004
+DON-2026-0354,11/03/2026,Mar, school,Al Azhar Institute,in-kind,12000,VOL-033
+DON-2026-0124,2026-03-12,2026-03,Individual,Anonymous,online,2500,
+DON-2026-0192,12/03/2026,2026-03, company,,bank transfer,55000,VOL-028
+DON-2026-0270,13-Mar-2026,March,school,St. Mark School,bank transfer ,18000,VOL-030
+DON-2026-0247,15-Mar-2026,March,company,El Masry Textiles,online,50000,VOL-018
+DON-2026-0427,15-Mar-2026,Mar,individual,,cash,egp 800,VOL-037
+DON-2026-0237,16-Mar-2026,2026-03,Company,Suez Steel Works,bank transfer,60000,VOL-009
+DON-2026-0295,2026-03-16,2026-03,individual,,Online,  800  ,VOL-015
+DON-2026-0143,17/03/2026,2026-03,individual,فاعل خير,cash,300,VOL-038
+DON-2026-0007,18/03/2026,Mar,individual,,online,750,VOL-009
+DON-2026-0166,2026-03-18,Mar,school,مدرسة المستقبل,online,28500,VOL-013
+DON-2026-0240,2026-03-18,2026-03,individual,فاعل خير,Cash,1500,VOL-039
+DON-2026-0361,18-Mar-2026,Mar,individual,فاعل خير,bank transfer,1000,VOL-026
+DON-2026-0182,2026-03-19,March, individual,,bank transfer,2500,VOL-028
+DON-2026-0207,19-Mar-2026,Mar, individual,فاعل خير,cash,2000 EGP,VOL-004
+DON-2026-0098,20-Mar-2026,2026-03,school,Cairo International School,in-kind,13000,VOL-017
+DON-2026-0109,20/03/2026,Mar,individual,فاعل خير,In-Kind,  3100  ,VOL-019
+DON-2026-0389,20/03/2026,Mar,company,Cairo Cement Group,Online,55000,VOL-036
+DON-2026-0391,20/03/2026,Mar, individual,,online,400,VOL-033
+DON-2026-0444,20-Mar-2026,2026-03,company,Al Amal Pharma,bank transfer,50000,VOL-009
+DON-2026-0484,2026-03-20,Mar,company,Al Amal Pharma,in-kind,21000,VOL-029
+DON-2026-0122,21-Mar-2026,Mar,individual,  Ahmed Ali ,Cash,600,VOL-029
+DON-2026-0468,21-Mar-2026,2026-03,individual,,cash ,2500,VOL-037
+DON-2026-0468,21-Mar-2026,2026-03,individual,,cash ,2500,VOL-037
+DON-2026-0029,22-Mar-2026,March,individual,,online,egp 800,VOL-036
+DON-2026-0300,2026-03-22,2026-03,individual,,online,egp 2500,VOL-026
+DON-2026-0013,23-Mar-2026,مارس,individual,Anonymous, cash,400 EGP,VOL-027
+DON-2026-0421,23-Mar-2026,2026-03,company,شركة مصر للبلاستيك,Bank Transfer,70000,VOL-026
+DON-2026-0445,23-Mar-2026,Mar,individual,,online,800,VOL-030
+DON-2026-0199,24-Mar-2026,Mar,individual,  Ahmed Ali ,online,800,VOL-034
+DON-2026-0030,25/03/2026,2026-03,individual,,Cash,1500,VOL-037
+DON-2026-0178,2026-03-25,مارس,individual,فاعل خير,Online,1000,VOL-035
+DON-2026-0256,25-Mar-2026,2026-03,individual,Anonymous,online,1200,VOL-017
+DON-2026-0294,2026-03-25,2026-03,individual,Anonymous,online ,800,VOL-011
+DON-2026-0337,25-Mar-2026,2026-03,company,شركة مصر للبلاستيك,bank transfer,  85000  ,VOL-038
+DON-2026-0380,25-Mar-2026,مارس,individual ,,online,2500,VOL-005
+DON-2026-0380,25-Mar-2026,مارس,individual ,,online,2500,VOL-005
+DON-2026-0263,26-Mar-2026,2026-03,individual,Individual donor,Cash,2500,VOL-036
+DON-2026-0142,27/03/2026,2026-03,mosque ,El Salam Mosque,cash ,15000,VOL-023
+DON-2026-0156,27-Mar-2026,Mar, school,Al Azhar Institute,online,30000,VOL-021
+DON-2026-0343,27/03/2026,Mar, individual,Individual donor,bank transfer,2500,VOL-007
+DON-2026-0006,28/03/2026,2026-03,company ,Al Amal Pharma,bank transfer ,EGP 85000,VOL-017
+DON-2026-0167,28-Mar-2026,2026-03,individual,,online,800,VOL-015
+DON-2026-0167,28-Mar-2026,2026-03,individual,,online,800,VOL-015
+DON-2026-0359,2026-03-28,Mar,individual,Individual donor,online,2000,VOL-035
+DON-2026-0168,01/04/2026,2026-04,Individual,  Ahmed Ali ,online,1200,VOL-005
+DON-2026-0028,02/04/2026,2026-04,company,Nile Trading Co.,in-kind,  31000  ,VOL-021
+DON-2026-0259,02-Apr-2026,April,Individual,Anonymous,online,egp 750,VOL-003
+DON-2026-0453,02-Apr-2026,Apr,Individual,  Ahmed Ali ,cash,EGP 800,VOL-005
+DON-2026-0387,03/04/2026,أبريل,Individual,,Online,egp 1200,VOL-036
+DON-2026-0352,05/04/2026,2026-04,individual ,Individual donor,cash,  1000  ,VOL-038
+DON-2026-0130,06-Apr-2026,2026-04, company,Delta Foods,bank transfer ,  25000  ,VOL-037
+DON-2026-0136,06-Apr-2026,Apr,mosque,مسجد السلام,in-kind,8500,VOL-040
+DON-2026-0188,06/04/2026,2026-04,mosque,Al Rahman Mosque,in-kind,1500,VOL-036
+DON-2026-0303,2026-04-07,April,Individual,فاعل خير,Online,1800,VOL-040
+DON-2026-0351,07-Apr-2026,أبريل,Individual,  Ahmed Ali ,online,2500,VOL-002
+DON-2026-0364,07-Apr-2026,2026-04,individual,Individual donor,cash ,750,VOL-013
+DON-2026-0053,08-Apr-2026,April, individual,Anonymous,Bank Transfer,1000,VOL-040
+DON-2026-0249,08/04/2026,2026-04,company ,Nile Trading Co.,bank transfer,85000,VOL-016
+DON-2026-0326,2026-04-08,Apr,individual,فاعل خير,cash,2500,VOL-012
+DON-2026-0417,08-Apr-2026,2026-04,company ,Al Amal Pharma, bank transfer,55000,VOL-003
+DON-2026-0424,2026-04-08,2026-04,individual,Anonymous,Online,800,VOL-017
+DON-2026-0481,2026-04-08,2026-04,individual,Individual donor,online,3000,VOL-034
+DON-2026-0437,2026-04-09,Apr,Individual,,Online,1800,VOL-036
+DON-2026-0165,12-Apr-2026,2026-04,individual,,cash,3000,VOL-011
+DON-2026-0262,12-Apr-2026,April,company,Cairo Cement Group,online,45000,VOL-017
+DON-2026-0344,13/04/2026,2026-04,School,مدرسة النصر الابتدائية,online,egp 26000,VOL-001
+DON-2026-0101,2026-04-14,2026-04,company,شركة النيل للتجارة,Bank Transfer,75000,VOL-024
+DON-2026-0101,2026-04-14,2026-04,company,شركة النيل للتجارة,Bank Transfer,75000,VOL-024
+DON-2026-0065,2026-04-16,Apr,School,مدرسة المستقبل,Bank Transfer,38000,VOL-035
+DON-2026-0065,2026-04-16,Apr,School,مدرسة المستقبل,Bank Transfer,38000,VOL-035
+DON-2026-0161,17-Apr-2026,Apr,Individual,,bank transfer,  500  ,VOL-036
+DON-2026-0161,17-Apr-2026,Apr,Individual,,bank transfer,  500  ,VOL-036
+DON-2026-0115,19-Apr-2026,2026-04,Individual,,Cash,300,VOL-013
+DON-2026-0227,19/04/2026,2026-04,school,مدرسة المستقبل,bank transfer,21000,VOL-039
+DON-2026-0433,2026-04-19,Apr,company,Al Amal Pharma,bank transfer,60000,VOL-033
+DON-2026-0111,20/04/2026,2026-04,individual,,cash,2000,VOL-003
+DON-2026-0114,21/04/2026,2026-04,school,Al Azhar Institute,online,22500,VOL-023
+DON-2026-0198,21-Apr-2026,Apr,individual,فاعل خير,cash,  600  ,VOL-039
+DON-2026-0349,21-Apr-2026,2026-04,Company,Orascom Logistics,bank transfer,25000,VOL-013
+DON-2026-0001,22/04/2026,أبريل,Individual,Anonymous,bank transfer,3000,VOL-005
+DON-2026-0001,22/04/2026,أبريل,Individual,Anonymous,bank transfer,3000,VOL-005
+DON-2026-0289,2026-04-23,2026-04,school,Modern Academy,online,egp 16000,VOL-903
+DON-2026-0076,24-Apr-2026,2026-04,Individual,فاعل خير, online,EGP 750,VOL-026
+DON-2026-0172,24-Apr-2026,2026-04,company ,,bank transfer,35000,VOL-038
+DON-2026-0442,24/04/2026,2026-04,school ,Cairo International School,online,38000,VOL-035
+DON-2026-0068,25/04/2026,2026-04,individual ,,Cash,EGP 600,VOL-040
+DON-2026-0105,25-Apr-2026,2026-04,individual,,Bank Transfer,600,VOL-014
+DON-2026-0489,25-Apr-2026,2026-04,individual ,,cash ,300,VOL-006
+DON-2026-0324,26-Apr-2026,2026-04,mosque,Al Rahman Mosque,in-kind,2000,VOL-033
+DON-2026-0416,26-Apr-2026,2026-04,school ,Al Azhar Institute,online,27000,VOL-039
+DON-2026-0418,2026-04-26,أبريل,individual ,Individual donor,bank transfer,400,VOL-004
+DON-2026-0119,27-Apr-2026,Apr,individual,Individual donor,cash,600,VOL-012
+DON-2026-0464,27-Apr-2026,2026-04,mosque,Al Noor Mosque,Cash,16000,VOL-007
+DON-2026-0487,2026-04-27,2026-04,mosque,مسجد النور,in-kind,2000,VOL-039
+DON-2026-0051,2026-04-28,2026-04,company,شركة مصر للبلاستيك,in-kind,10000 EGP,VOL-001
+DON-2026-0179,01-May-2026,2026-05,Individual,,online,800,VOL-026
+DON-2026-0280,2026-05-01,2026-05,individual ,,cash,3000,VOL-021
+DON-2026-0290,2026-05-01,مايو,school ,مدرسة النصر الابتدائية,bank transfer,egp 31000,VOL-023
+DON-2026-0467,01/05/2026,مايو,individual,Anonymous,online,500,VOL-012
+DON-2026-0063,02/05/2026,May,school ,St. Mark School,bank transfer,36000,VOL-015
+DON-2026-0140,04/05/2026,2026-05,Individual,, bank transfer,600,VOL-009
+DON-2026-0002,05-May-2026,مايو,company,شركة مصر للبلاستيك,Bank Transfer,75000,VOL-003
+DON-2026-0328,05-May-2026,May,mosque,مسجد الرحمة,cash,  19500  ,VOL-011
+DON-2026-0450,2026-05-05,May,school,St. Mark School,bank transfer,24000,VOL-019
+DON-2026-0486,05-May-2026,May,Company,Al Amal Pharma,In-Kind,35000 EGP,VOL-020
+DON-2026-0102,06-May-2026,2026-05,individual,,bank transfer,2000 EGP,VOL-032
+DON-2026-0242,2026-05-06,2026-05,Individual,,Cash,1000,VOL-007
+DON-2026-0413,2026-05-06,مايو,Individual,,online ,1200,VOL-003
+DON-2026-0479,06/05/2026,May,company,El Masry Textiles,bank transfer,  85000  ,VOL-040
+DON-2026-0004,2026-05-07,مايو,company,Green Fields Farms,bank transfer,50000,VOL-006
+DON-2026-0096,2026-05-07,2026-05,mosque,Al Rahman Mosque,cash,9500,VOL-014
+DON-2026-0171,2026-05-09,2026-05,school,مدرسة المستقبل,Bank Transfer,26500,VOL-012
+DON-2026-0015,10-May-2026,2026-05,school,مدرسة النصر الابتدائية,in-kind ,8400000 EGP,VOL-011
+DON-2026-0133,11-May-2026,May,individual,,cash,1200,VOL-011
+DON-2026-0150,13/05/2026,2026-05,mosque,مسجد السلام,bank transfer,,VOL-012
+DON-2026-0014,2026-05-14,2026-05,individual,Individual donor,online,300,VOL-029
+DON-2026-0494,14-May-2026,مايو,individual,فاعل خير, cash,1500,VOL-040
+DON-2026-0415,15/05/2026,2026-05,individual ,Anonymous,Cash,1200,VOL-029
+DON-2026-0160,16-May-2026,2026-05,company,Orascom Logistics,bank transfer,75000,VOL-023
+DON-2026-0436,2026-05-16,مايو,company,شركة مصر للبلاستيك,Bank Transfer,85000,VOL-032
+DON-2026-0475,2026-05-16,مايو,mosque,Al Fath Mosque,cash,11500,VOL-032
+DON-2026-0385,17-May-2026,May,individual,Anonymous,bank transfer,750 EGP,VOL-020
+DON-2026-0152,18-May-2026,May,school,مدرسة النصر الابتدائية, in-kind,14000,VOL-037
+DON-2026-0348,2026-05-18,2026-05,individual,,cash,1200,VOL-036
+DON-2026-0216,19-May-2026,May,Individual,,Cash,1000,VOL-031
+DON-2026-0018,20/05/2026,May,individual,Anonymous,cash,EGP 1800,
+DON-2026-0309,20/05/2026,2026-05,individual,Individual donor,Online,3000,VOL-036
+DON-2026-0177,22-May-2026,2026-05,individual,  Ahmed Ali ,cash,750,VOL-011
+DON-2026-0185,23/05/2026,May,individual,فاعل خير,bank transfer ,1500,VOL-018
+DON-2026-0058,2026-05-25,2026-05,individual,,Bank Transfer,800,VOL-039
+DON-2026-0095,2026-05-25,May,school,St. Mark School,in-kind,19000,VOL-013
+DON-2026-0296,2026-05-25,May,individual,  Ahmed Ali ,Cash,1000,VOL-020
+DON-2026-0334,25-May-2026,May,individual ,Individual donor,in-kind,2500,VOL-010
+DON-2026-0258,2026-05-26,2026-05,Individual,فاعل خير,in-kind,1800,VOL-027
+DON-2026-0362,26/05/2026,2026-05, mosque,Al Fath Mosque,in-kind,4500,VOL-001
+DON-2026-0369,2026-05-27,2026-05,individual,,online,egp 600,VOL-021
+DON-2026-0040,28/05/2026,2026-05,mosque,Al Fath Mosque, cash,13000,VOL-004
+DON-2026-0080,28/05/2026,May,Individual,  Ahmed Ali ,bank transfer,1000,VOL-014
+DON-2026-0170,28-May-2026,2026-05,company ,Suez Steel Works,Bank Transfer,EGP 90000,VOL-031
+DON-2026-0212,28/05/2026,May,individual ,  Ahmed Ali , cash,400,VOL-031
+DON-2026-0312,2026-05-28,May,school,Modern Academy,Online,  31000  ,VOL-027
+DON-2026-0117,01/06/2026,Jun,school,El Nasr School,bank transfer,28000,VOL-008
+DON-2026-0141,2026-06-01,2026-06,company,Cairo Cement Group,bank transfer,90000,VOL-034
+DON-2026-0201,01-Jun-2026,يونيو, individual,,Online,750,VOL-002
+DON-2026-0378,2026-06-02,2026-06,individual,,cash,400,VOL-040
+DON-2026-0443,2026-06-05,June,company,شركة مصر للبلاستيك,in-kind,EGP 8000,VOL-006
+DON-2026-0373,2026-06-06,2026-06,Company,Cairo Cement Group,in-kind ,25000,VOL-030
+DON-2026-0203,07-Jun-2026,يونيو, mosque,مسجد النور, cash,7000,VOL-008
+DON-2026-0238,07/06/2026,2026-06,individual,,bank transfer,600,VOL-005
+DON-2026-0254,07-Jun-2026,Jun,school,St. Mark School,online,28500,VOL-023
+DON-2026-0346,08/06/2026,2026-06,individual,,cash,2500,VOL-035
+DON-2026-0128,09-Jun-2026,June, individual,,online,1200,VOL-028
+DON-2026-0304,09-Jun-2026,Jun,individual,,Online,1800,VOL-001
+DON-2026-0134,11-Jun-2026,Jun,individual,,online,600,VOL-013
+DON-2026-0462,12-Jun-2026,Jun, school,St. Mark School,bank transfer,28000,VOL-008
+DON-2026-0057,13-Jun-2026,Jun,Individual,,cash,750,VOL-004
+DON-2026-0316,2026-06-13,Jun,company ,East Delta Mills,in-kind,37000,VOL-001
+DON-2026-0360,2026-06-15,2026-06,school,El Nasr School,bank transfer,36000,VOL-015
+DON-2026-0045,16-Jun-2026,June,individual ,,online ,1500,VOL-012
+DON-2026-0336,16-Jun-2026,Jun,school,Al Azhar Institute,Online,16000,VOL-034
+DON-2026-0048,2026-06-17,2026-06, individual,,cash,300,VOL-032
+DON-2026-0158,17-Jun-2026,2026-06,individual,,online ,750,VOL-025
+DON-2026-0066,18/06/2026,Jun,company,Nile Trading Co.,Bank Transfer,80000,VOL-014
+DON-2026-0432,2026-06-18,Jun,individual,Individual donor,cash,  3000  ,VOL-031
+DON-2026-0430,21-Jun-2026,يونيو,individual,,online,egp 500,VOL-030
+DON-2026-0435,21-Jun-2026,2026-06,company,Suez Steel Works,In-Kind,,VOL-004
+DON-2026-0470,2026-06-22,2026-06, mosque,مسجد السلام,cash,17000,VOL-016
+DON-2026-0041,23-Jun-2026,2026-06,individual,Anonymous,bank transfer,400,VOL-012
+DON-2026-0184,24-Jun-2026,Jun,individual ,فاعل خير,cash,egp 1000,VOL-039
+DON-2026-0399,24/06/2026,Jun,individual ,,Cash,400,VOL-023
+DON-2026-0431,24-Jun-2026,2026-06,School,Modern Academy,Bank Transfer,35000,VOL-032
+DON-2026-0431,24-Jun-2026,2026-06,School,Modern Academy,Bank Transfer,35000,VOL-032
+DON-2026-0100,26-Jun-2026,2026-06,school,El Nasr School,in-kind,19000,VOL-004
+DON-2026-0222,26-Jun-2026,2026-06,individual,  Ahmed Ali ,bank transfer,1500,VOL-015
+DON-2026-0268,26-Jun-2026,يونيو,mosque,El Salam Mosque,in-kind,4000,
+DON-2026-0175,2026-06-28,Jun,mosque,مسجد النور,cash,9000,VOL-020
+DON-2026-0376,2026-07-01,2026-07,Individual,Anonymous,cash,,VOL-038
+DON-2026-0021,02-Jul-2026,2026-07,company,Delta Foods,online,25000,VOL-037
+DON-2026-0287,02-Jul-2026,Jul,individual ,فاعل خير,online ,1000 EGP,VOL-026
+DON-2026-0118,2026-07-03,Jul,individual,Individual donor,bank transfer,1000 EGP,VOL-013
+DON-2026-0308,09-Jul-2026,Jul,individual ,,bank transfer,1500 EGP,VOL-016
+DON-2026-0123,2026-07-11,2026-07,individual,  Ahmed Ali ,online,400,VOL-030
+DON-2026-0219,11-Jul-2026,July,individual,فاعل خير,cash,400,VOL-027
+DON-2026-0490,15/07/2026,Jul,mosque ,,In-Kind,6000,VOL-010
+DON-2026-0031,16-Jul-2026,Jul,company,El Masry Textiles,in-kind,15000,VOL-031
+DON-2026-0252,2026-07-16,Jul,individual ,Individual donor,in-kind,2000,VOL-013
+DON-2026-0180,21/07/2026,2026-07, individual,,Cash,2000,VOL-028
+DON-2026-0410,2026-07-22,2026-07,individual,  Ahmed Ali ,Online,EGP 1500,VOL-015
+DON-2026-0224,2026-07-24,2026-07,school,مدرسة المستقبل, bank transfer,7000,VOL-003
+DON-2026-0301,24/07/2026,Jul,individual,Anonymous,bank transfer,,VOL-019
+DON-2026-0319,25-Jul-2026,2026-07,school,El Nasr School, in-kind,8000,VOL-018
+DON-2026-0279,2026-07-26,July,Individual,,Cash,  400  ,
+DON-2026-0426,26-Jul-2026,2026-07,company,Green Fields Farms,online,45000,VOL-033
+DON-2026-0439,27-Jul-2026,July,individual,,online,1000,VOL-027
+DON-2026-0145,01-Aug-2026,Aug,individual ,Anonymous, online,400,VOL-020
+DON-2026-0409,01/08/2026,Aug,individual,  Ahmed Ali ,cash ,3000,VOL-014
+DON-2026-0009,02/08/2026,Aug,individual,Individual donor,online,750,VOL-022
+DON-2026-0384,03/08/2026,August,individual,  Ahmed Ali ,online,800,VOL-013
+DON-2026-0465,03-Aug-2026,August,school,St. Mark School,bank transfer,20500,VOL-035
+DON-2026-0157,04-Aug-2026,2026-08,individual,  Ahmed Ali ,online,750,VOL-039
+DON-2026-0350,2026-08-06,Aug,individual ,  Ahmed Ali ,cash,1500,VOL-019
+DON-2026-0456,2026-08-06,Aug,company,شركة مصر للبلاستيك,bank transfer,60000,VOL-012
+DON-2026-0456,2026-08-06,Aug,company,شركة مصر للبلاستيك,bank transfer,60000,VOL-012
+DON-2026-0187,2026-08-07,Aug,Individual,فاعل خير,cash,3000,VOL-013
+DON-2026-0367,07/08/2026,أغسطس,individual,,online ,400,VOL-037
+DON-2026-0033,09/08/2026,2026-08,company,Cairo Cement Group,bank transfer,40000,VOL-010
+DON-2026-0059,09-Aug-2026,2026-08,school,El Nasr School,online,18500,VOL-901
+DON-2026-0412,09-Aug-2026,2026-08,company,El Masry Textiles,Bank Transfer,60000,VOL-020
+DON-2026-0499,11/08/2026,2026-08,School,Al Azhar Institute,online,6500,VOL-003
+DON-2026-0400,13-Aug-2026,2026-08,individual,فاعل خير,online,1800,VOL-013
+DON-2026-0060,14-Aug-2026,Aug,school,Cairo International School,online,26500,
+DON-2026-0233,14-Aug-2026,أغسطس,individual,  Ahmed Ali ,cash,500,VOL-018
+DON-2026-0342,14-Aug-2026,August,School,El Nasr School,bank transfer,9000,VOL-022
+DON-2026-0064,15-Aug-2026,Aug,individual,  Ahmed Ali ,Cash,800,VOL-028
+DON-2026-0278,15/08/2026,Aug,individual ,,cash,EGP 300,VOL-008
+DON-2026-0485,2026-08-16,2026-08,School,Ismailia Language School,bank transfer,22500,VOL-023
+DON-2026-0264,17/08/2026,أغسطس,Company,Cairo Cement Group,online,55000,VOL-037
+DON-2026-0358,17-Aug-2026,Aug,Mosque,Al Fath Mosque,bank transfer,18500,VOL-903
+DON-2026-0458,17-Aug-2026,August,individual,Individual donor,cash,1500,VOL-035
+DON-2026-0190,18/08/2026,2026-08,school ,Al Azhar Institute,bank transfer,20000,VOL-035
+DON-2026-0266,19-Aug-2026,2026-08,individual ,فاعل خير,Online,750,VOL-037
+DON-2026-0195,20-Aug-2026,Aug,individual,,bank transfer,1500,VOL-021
+DON-2026-0205,20/08/2026,2026-08,company ,Cairo Cement Group,bank transfer,35000,VOL-038
+DON-2026-0223,2026-08-20,Aug,individual,Anonymous,cash,1200 EGP,VOL-010
+DON-2026-0284,22-Aug-2026,Aug,company,شركة الدلتا للأغذية,bank transfer,85000,VOL-005
+DON-2026-0011,23-Aug-2026,2026-08,individual,فاعل خير,cash,EGP 2500,VOL-017
+DON-2026-0043,26-Aug-2026,Aug,company ,Orascom Logistics,bank transfer ,  35000  ,VOL-018
+DON-2026-0386,28-Aug-2026,Aug,Individual,فاعل خير,online,1200 EGP,VOL-020
+DON-2026-0147,01-Sep-2026,Sep,individual ,,cash,1800,VOL-020
+DON-2026-0225,2026-09-01,2026-09,individual,,online,1500,
+DON-2026-0338,01-Sep-2026,2026-09, company,Green Fields Farms,Bank Transfer,85000,VOL-025
+DON-2026-0231,02/09/2026,2026-09,Individual,  Ahmed Ali , cash,600,VOL-014
+DON-2026-0231,02/09/2026,2026-09,Individual,  Ahmed Ali , cash,600,VOL-014
+DON-2026-0112,04/09/2026,2026-09,individual,,cash,600,VOL-026
+DON-2026-0401,2026-09-04,سبتمبر,mosque,El Salam Mosque,bank transfer,3000,VOL-024
+DON-2026-0022,06/09/2026,Sep,individual,Individual donor,bank transfer,2000,VOL-021
+DON-2026-0020,07-Sep-2026,September, school,Ismailia Language School,in-kind,12000,VOL-027
+DON-2026-0189,08-Sep-2026,Sep,school,Cairo International School,bank transfer,26000,VOL-004
+DON-2026-0042,09-Sep-2026,September,company,شركة مصر للبلاستيك,bank transfer,40000,VOL-033
+DON-2026-0047,09-Sep-2026,Sep,individual,  Ahmed Ali ,online,600,VOL-026
+DON-2026-0126,09/09/2026,2026-09, individual,,online,1800,VOL-021
+DON-2026-0126,09/09/2026,2026-09, individual,,online,1800,VOL-021
+DON-2026-0377,09/09/2026,سبتمبر,individual ,,Online,3000,VOL-032
+DON-2026-0027,2026-09-10,Sep,school,El Nasr School,bank transfer,17500,VOL-012
+DON-2026-0079,2026-09-10,Sep,individual,  Ahmed Ali ,bank transfer,1500,VOL-025
+DON-2026-0079,2026-09-10,Sep,individual,  Ahmed Ali ,bank transfer,1500,VOL-025
+DON-2026-0073,11-Sep-2026,Sep,Individual,Anonymous,cash,600,VOL-030
+DON-2026-0218,11-Sep-2026,2026-09,School,Modern Academy,Online,16500,VOL-012
+DON-2026-0363,2026-09-12,2026-09,individual,,bank transfer,600,VOL-020
+DON-2026-0038,2026-09-13,September,individual,,cash,EGP 2500,VOL-006
+DON-2026-0275,13-Sep-2026,سبتمبر,school,مدرسة النصر الابتدائية,online,-15000,VOL-015
+DON-2026-0265,14-Sep-2026,2026-09,company ,Nile Trading Co.,bank transfer,85000,VOL-029
+DON-2026-0139,15/09/2026,Sep,Individual,Individual donor,online,600,VOL-020
+DON-2026-0393,16-Sep-2026,2026-09,school,Ismailia Language School,bank transfer,22000,VOL-009
+DON-2026-0062,17-Sep-2026,Sep,Individual,Anonymous,Online,95000000,VOL-036
+DON-2026-0099,18-Sep-2026,September,school,St. Mark School,bank transfer,-2500 EGP,VOL-009
+DON-2026-0333,2026-09-18,2026-09,company,Nile Trading Co.,Bank Transfer,50000,VOL-014
+DON-2026-0226,2026-09-20,September,mosque,مسجد السلام,in-kind,EGP 4000,VOL-002
+DON-2026-0471,2026-09-20,Sep,individual,,bank transfer,1800 EGP,VOL-021
+DON-2026-0498,20-Sep-2026,September,Mosque,مسجد الرحمة,bank transfer,15000,VOL-005
+DON-2026-0012,21-Sep-2026,سبتمبر,individual,  Ahmed Ali ,cash,750,VOL-021
+DON-2026-0292,2026-09-21,Sep,individual,,cash ,800,VOL-006
+DON-2026-0067,22-Sep-2026,2026-09,individual ,,online,2000,VOL-031
+DON-2026-0320,22/09/2026,Sep,Mosque,Al Noor Mosque,cash ,3000,VOL-037
+DON-2026-0010,2026-09-24,Sep,school,Cairo International School,Bank Transfer,30500,VOL-014
+DON-2026-0034,24-Sep-2026,2026-09,company,شركة مصر للبلاستيك, in-kind,egp 13000,VOL-035
+DON-2026-0383,24/09/2026,2026-09,Individual,,in-kind,2800,VOL-019
+DON-2026-0335,25/09/2026,Sep,individual,  Ahmed Ali ,online,1500,VOL-016
+DON-2026-0440,25/09/2026,September,individual,,cash,1800,VOL-039
+DON-2026-0460,25-Sep-2026,Sep,Individual,  Ahmed Ali ,cash,EGP 2500,VOL-014
+DON-2026-0024,26/09/2026,Sep,Individual,, online,600,VOL-033
+DON-2026-0253,26-Sep-2026,Sep,mosque,مسجد الرحمة,cash,12000,VOL-025
+DON-2026-0423,26/09/2026,2026-09,school,مدرسة النصر الابتدائية,online,38500,VOL-003
+DON-2026-0044,27-Sep-2026,2026-09,Individual,فاعل خير,Online,300,VOL-035
+DON-2026-0261,2026-09-27,سبتمبر,individual,, cash,500,VOL-001
+DON-2026-0050,28-Sep-2026,Sep,individual,Anonymous,cash ,  600  ,VOL-008
+DON-2026-0173,2026-09-28,Sep,school,مدرسة النصر الابتدائية, online,8500 EGP,VOL-015
+DON-2026-0131,01/10/2026,2026-10,individual ,Anonymous,online,  300  ,VOL-026
+DON-2026-0411,2026-10-02,Oct,school,Al Azhar Institute,in-kind,18500,VOL-013
+DON-2026-0419,02-Oct-2026,2026-10,individual,,online,750,VOL-013
+DON-2026-0072,04-Oct-2026,2026-10,school,Modern Academy,online,egp 10500,VOL-025
+DON-2026-0330,04-Oct-2026,2026-10,company,شركة الدلتا للأغذية,in-kind ,14000,VOL-004
+DON-2026-0356,05-Oct-2026,2026-10,Mosque,مسجد السلام,cash,,VOL-023
+DON-2026-0395,06/10/2026,October,school,Al Azhar Institute,bank transfer,6000,VOL-037
+DON-2026-0026,07/10/2026,October,individual,  Ahmed Ali ,cash,3000,VOL-040
+DON-2026-0071,07-Oct-2026,Oct,school,El Nasr School,bank transfer,20000,VOL-001
+DON-2026-0090,07-Oct-2026,2026-10,individual,فاعل خير,online,400,
+DON-2026-0120,07/10/2026,2026-10,Individual,Anonymous,cash,1500,VOL-007
+DON-2026-0127,07/10/2026,Oct,individual,,bank transfer,1500,VOL-030
+DON-2026-0246,07-Oct-2026,Oct,individual,, online,3000,VOL-023
+DON-2026-0321,07-Oct-2026,أكتوبر,individual,,online,1200,VOL-003
+DON-2026-0193,09-Oct-2026,2026-10,company,Green Fields Farms,bank transfer,25000,VOL-015
+DON-2026-0230,2026-10-12,2026-10,individual ,  Ahmed Ali ,cash,1500,VOL-011
+DON-2026-0315,12-Oct-2026,أكتوبر,individual,Individual donor,cash,egp 1500,VOL-032
+DON-2026-0317,13-Oct-2026,2026-10,company,Suez Steel Works,Online,70000 EGP,VOL-013
+DON-2026-0483,13-Oct-2026,2026-10,company ,Suez Steel Works,bank transfer,90000,VOL-021
+DON-2026-0214,2026-10-14,2026-10,individual,Individual donor, online,1500,VOL-034
+DON-2026-0236,15-Oct-2026,2026-10,individual,,online,1500,VOL-005
+DON-2026-0496,15/10/2026,أكتوبر,individual ,,online,300,VOL-028
+DON-2026-0074,16/10/2026,أكتوبر,individual ,فاعل خير,cash,400,VOL-024
+DON-2026-0322,2026-10-16,Oct,individual,,cash,3000,VOL-014
+DON-2026-0368,16-Oct-2026,October,individual ,Anonymous,cash,1500,VOL-011
+DON-2026-0438,16-Oct-2026,أكتوبر,individual ,Individual donor,cash,2500,VOL-034
+DON-2026-0288,18/10/2026,Oct,individual,,online,1800,VOL-005
+DON-2026-0381,18-Oct-2026,2026-10,individual,,cash,750,VOL-017
+DON-2026-0397,18-Oct-2026,أكتوبر,individual,Individual donor,cash,1000,VOL-901
+DON-2026-0144,2026-10-19,2026-10,school,Ismailia Language School,bank transfer,25000,VOL-023
+DON-2026-0234,19/10/2026,2026-10, school,Cairo International School, in-kind,EGP 2500,VOL-023
+DON-2026-0245,19/10/2026,October,individual,,bank transfer,1000,VOL-008
+DON-2026-0132,20-Oct-2026,Oct,individual,, online,500,VOL-029
+DON-2026-0406,20-Oct-2026,2026-10,individual,Individual donor,online,EGP 3000,VOL-026
+DON-2026-0104,21-Oct-2026,Oct,individual ,فاعل خير,in-kind,  900  ,VOL-027
+DON-2026-0244,21-Oct-2026,Oct,individual,  Ahmed Ali ,cash,2000 EGP,VOL-027
+DON-2026-0077,22-Oct-2026,Oct,mosque,Al Noor Mosque,Cash,11500,VOL-040
+DON-2026-0125,23/10/2026,Oct,School,El Nasr School,bank transfer,12500 EGP,VOL-020
+DON-2026-0125,23/10/2026,Oct,School,El Nasr School,bank transfer,12500 EGP,VOL-020
+DON-2026-0211,23/10/2026,October,school,St. Mark School,bank transfer,28500,VOL-029
+DON-2026-0243,23-Oct-2026,2026-10,individual ,Anonymous,online,1000,VOL-015
+DON-2026-0341,23-Oct-2026,Oct,individual,,online,2000,VOL-018
+DON-2026-0420,23/10/2026,2026-10,company,شركة مصر للبلاستيك,bank transfer,  55000  ,VOL-003
+DON-2026-0017,24-Oct-2026,2026-10,Individual,,in-kind,1800,VOL-017
+DON-2026-0273,25-Oct-2026,أكتوبر, individual,,cash,1500,VOL-002
+DON-2026-0422,26/10/2026,Oct,school,Modern Academy,online,egp 23500,VOL-006
+DON-2026-0163,27/10/2026,Oct,Individual,,cash ,  800  ,VOL-004
+DON-2026-0260,2026-10-28,October, individual,  Ahmed Ali ,online,1000,VOL-009
+DON-2026-0146,01-Nov-2026,Nov,individual ,,cash,750,VOL-040
+DON-2026-0434,2026-11-01,2026-11,Individual,Individual donor,online ,1800,VOL-003
+DON-2026-0036,2026-11-04,Nov,Individual,,cash ,2500,VOL-003
+DON-2026-0110,06-Nov-2026,2026-11,individual,,cash,500,VOL-017
+DON-2026-0365,2026-11-06,نوفمبر,company,Al Amal Pharma,bank transfer,EGP 30000,VOL-032
+DON-2026-0151,2026-11-09,2026-11,company,Delta Foods,online,egp 55000,VOL-035
+DON-2026-0459,11/11/2026,2026-11,school,مدرسة النصر الابتدائية,bank transfer,13000,VOL-027
+DON-2026-0081,13-Nov-2026,Nov,individual,  Ahmed Ali ,cash,1800,VOL-037
+DON-2026-0255,14-Nov-2026,2026-11,individual ,Anonymous,cash,3000 EGP,VOL-036
+DON-2026-0277,15-Nov-2026,2026-11,Individual,,online,600,VOL-036
+DON-2026-0089,16/11/2026,2026-11,school ,مدرسة النصر الابتدائية,bank transfer ,egp 38500,VOL-032
+DON-2026-0408,16-Nov-2026,2026-11,individual,,online,800,VOL-002
+DON-2026-0491,16-Nov-2026,2026-11,individual ,,cash,500,VOL-033
+DON-2026-0299,17-Nov-2026,2026-11,mosque,El Salam Mosque,cash,3500,VOL-004
+DON-2026-0299,17-Nov-2026,2026-11,mosque,El Salam Mosque,cash,3500,VOL-004
+DON-2026-0497,17/11/2026,نوفمبر,individual,  Ahmed Ali ,online,600,VOL-002
+DON-2026-0497,17/11/2026,نوفمبر,individual,  Ahmed Ali ,online,600,VOL-002
+DON-2026-0197,2026-11-18,نوفمبر,individual,Anonymous,cash,1800,VOL-032
+DON-2026-0306,2026-11-18,2026-11,individual,Anonymous,in-kind,egp 2500,VOL-026
+DON-2026-0276,20-Nov-2026,نوفمبر,individual ,Individual donor,Bank Transfer,400,VOL-017
+DON-2026-0023,2026-11-21,2026-11,individual,  Ahmed Ali ,cash ,800,VOL-034
+DON-2026-0037,21-Nov-2026,2026-11,company,شركة مصر للبلاستيك,bank transfer,90000,VOL-031
+DON-2026-0310,2026-11-22,Nov,company,Suez Steel Works,bank transfer,egp 50000,VOL-034
+DON-2026-0035,24/11/2026,2026-11,school,El Nasr School, bank transfer,39000,VOL-014
+DON-2026-0228,24/11/2026,2026-11,individual,,Online,400,VOL-006
+DON-2026-0457,25/11/2026,November,individual ,,cash,300,VOL-038
+DON-2026-0448,26/11/2026,November,individual ,Anonymous,cash,3000,VOL-032
+DON-2026-0046,2026-11-27,2026-11,individual,,cash,750,VOL-009
+DON-2026-0046,2026-11-27,2026-11,individual,,cash,750,VOL-009
+DON-2026-0186,2026-11-27,2026-11,company,شركة النيل للتجارة,bank transfer,75000,VOL-024
+DON-2026-0186,2026-11-27,2026-11,company,شركة النيل للتجارة,bank transfer,75000,VOL-024
+DON-2026-0347,27/11/2026,2026-11,company,Cairo Cement Group, in-kind,EGP 12000,VOL-022
+DON-2026-0106,01-Dec-2026,December,individual,,cash,1000,VOL-018
+DON-2026-0070,02-Dec-2026,ديسمبر,Individual,Individual donor,online,800,VOL-037
+DON-2026-0327,02-Dec-2026,2026-12,school,مدرسة النصر الابتدائية,online,34500,VOL-021
+DON-2026-0331,03/12/2026,2026-12,individual,,Online,1800,VOL-005
+DON-2026-0169,04-Dec-2026,2026-12,individual,Anonymous,Bank Transfer,500,VOL-038
+DON-2026-0239,04-Dec-2026,ديسمبر,Individual,فاعل خير,cash,600,VOL-005
+DON-2026-0162,05-Dec-2026,2026-12, individual,فاعل خير,online,1800,VOL-015
+DON-2026-0340,05/12/2026,ديسمبر, individual,  Ahmed Ali ,Cash,1200,VOL-030
+DON-2026-0291,07-Dec-2026,December,company,Cairo Cement Group,Bank Transfer,55000,VOL-020
+DON-2026-0269,08-Dec-2026,ديسمبر,Individual,,cash,,VOL-028
+DON-2026-0339,08-Dec-2026,2026-12,school,St. Mark School, bank transfer,17500,VOL-036
+DON-2026-0454,08-Dec-2026,2026-12,Individual,,online,1200,VOL-037
+DON-2026-0032,09/12/2026,ديسمبر,mosque,مسجد السلام,cash ,egp 16000,VOL-016
+DON-2026-0183,09-Dec-2026,December,company,شركة النيل للتجارة,in-kind,38000,VOL-025
+DON-2026-0282,2026-12-09,2026-12,individual ,  Ahmed Ali ,online,400,VOL-012
+DON-2026-0405,2026-12-09,2026-12,Individual,, cash,500,VOL-026
+DON-2026-0428,09/12/2026,Dec,mosque,مسجد النور,in-kind ,2500,
+DON-2026-0429,2026-12-09,December,individual ,,cash,1800,VOL-035
+DON-2026-0121,10-Dec-2026,December,Individual,,cash,1500,VOL-040
+DON-2026-0176,2026-12-11,ديسمبر, individual,  Ahmed Ali ,cash,500,VOL-014
+DON-2026-0379,11-Dec-2026,December,individual,فاعل خير,online,600,VOL-033
+DON-2026-0382,11-Dec-2026,2026-12,individual ,,bank transfer,500,VOL-040
+DON-2026-0382,11-Dec-2026,2026-12,individual ,,bank transfer,500,VOL-040
+DON-2026-0449,11-Dec-2026,2026-12,company,Al Amal Pharma,Online,90000,VOL-037
+DON-2026-0056,12-Dec-2026,2026-12,company,Al Amal Pharma,Bank Transfer,90000 EGP,VOL-001
+DON-2026-0194,12-Dec-2026,2026-12, individual,,cash,1000,VOL-004
+DON-2026-0241,12/12/2026,2026-12,individual,,online,1200,VOL-014
+DON-2026-0455,2026-12-12,2026-12,individual,  Ahmed Ali ,online,800,VOL-022
+DON-2026-0055,14-Dec-2026,December,individual ,Individual donor,Cash,750,VOL-014
+DON-2026-0298,15-Dec-2026,ديسمبر,school,Cairo International School,in-kind,6000,VOL-007
+DON-2026-0298,15-Dec-2026,ديسمبر,school,Cairo International School,in-kind,6000,VOL-007
+DON-2026-0446,15-Dec-2026,2026-12,school,Modern Academy,online,31000,VOL-034
+DON-2026-0281,16/12/2026,Dec,individual,,Cash,3000,VOL-022
+DON-2026-0092,17/12/2026,2026-12,individual,, online,1000 EGP,VOL-006
+DON-2026-0370,17-Dec-2026,2026-12,Individual,,cash,1500,VOL-005
+DON-2026-0441,17-Dec-2026,2026-12,School,Cairo International School,in-kind,13000,VOL-023
+DON-2026-0088,18/12/2026,Dec,mosque,Al Fath Mosque,cash,16000,VOL-013
+DON-2026-0148,18-Dec-2026,Dec,individual,فاعل خير,bank transfer,600,VOL-003
+DON-2026-0148,18-Dec-2026,Dec,individual,فاعل خير,bank transfer,600,VOL-003
+DON-2026-0086,19-Dec-2026,Dec,individual,,online,600,VOL-009
+DON-2026-0213,19-Dec-2026,2026-12,company,Suez Steel Works,bank transfer,35000,VOL-019
+DON-2026-0213,19-Dec-2026,2026-12,company,Suez Steel Works,bank transfer,35000,VOL-019
+DON-2026-0374,19/12/2026,Dec,individual,  Ahmed Ali ,In-Kind,3300,VOL-029
+DON-2026-0016,20-Dec-2026,December,mosque ,Al Fath Mosque,in-kind ,7500,VOL-019
+DON-2026-0371,20/12/2026,2026-12,company,Green Fields Farms,in-kind,18000,VOL-004
+DON-2026-0375,20/12/2026,2026-12,individual,,cash,750,VOL-007

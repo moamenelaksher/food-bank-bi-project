@@ -1,0 +1,8 @@
+dept_code,dept_name,cost_centre
+OPS,Operations,CC-1001
+LOG,Logistics,CC-1002
+WHS,Warehouse,CC-1003
+DWR,Data & Reporting,CC-1004
+VLM,Volunteer Management,CC-1005
+FIN,Finance,CC-1006
+HRD,Human Resources,CC-1007
